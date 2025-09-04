@@ -1,0 +1,106 @@
+[ {
+  "username" : "jim",
+  "password" : "$2a$10$NLr1obx7dQOthGuLWuC/Ge8k1pBk0ezCjGjE/MFjMwmUY5FEbzNBq",
+  "accountNonExpired" : true,
+  "credentialsNonExpired" : true,
+  "accountNonLocked" : true,
+  "enabled" : true
+}, {
+  "username" : "josh",
+  "password" : "$2a$10$w.GR6SKTTZr2yEibvz4BiOyY6QSiwLcVSvjGJsHQiFG2EMUL7EN8G",
+  "accountNonExpired" : true,
+  "credentialsNonExpired" : true,
+  "accountNonLocked" : true,
+  "enabled" : true
+}, {
+  "username" : "joe",
+  "password" : "$2a$10$IN6jy8Udxmu5R.rhwTuO9eFwAyms2Rq2EZPFWaOmNjA/2iqb1ZIs2",
+  "accountNonExpired" : true,
+  "credentialsNonExpired" : true,
+  "accountNonLocked" : true,
+  "enabled" : true
+}, {
+  "username" : "jin",
+  "password" : "$2a$10$Hi3FYUYYswhaNHZvr5ljh.UZ8GvVf1NAq8sVmJG0OrCBV3j36D0fq",
+  "accountNonExpired" : true,
+  "credentialsNonExpired" : true,
+  "accountNonLocked" : true,
+  "enabled" : true
+}, {
+  "username" : "Teju",
+  "password" : "$2a$10$lpsvdCy905R0o1RV7swpIeF9sJq2RE6JcraWf0O.awiXixHVAiSde",
+  "accountNonExpired" : true,
+  "credentialsNonExpired" : true,
+  "accountNonLocked" : true,
+  "enabled" : true
+}, {
+  "username" : "Tejaswini",
+  "password" : "$2a$10$6xcazUsrYZoaf6prQppQRO95eKW53R2yCLTNoUf96i4x0RHl3VR9y",
+  "accountNonExpired" : true,
+  "credentialsNonExpired" : true,
+  "accountNonLocked" : true,
+  "enabled" : true
+}, {
+  "username" : "Tejaswini A M",
+  "password" : "$2a$10$yCgRWn6ZAWhiY.4DjytTkeEE8eh5m5LxqhP/JllG/y/OsGqsnNXp2",
+  "accountNonExpired" : true,
+  "credentialsNonExpired" : true,
+  "accountNonLocked" : true,
+  "enabled" : true
+}, {
+  "username" : "Rahul",
+  "password" : "$2a$10$cI0fUu/qhhv9zVuf/cwaouy4Z4UilM1NZPtF6QDRAxq3A5tPLvGPq",
+  "accountNonExpired" : true,
+  "credentialsNonExpired" : true,
+  "accountNonLocked" : true,
+  "enabled" : true
+}, {
+  "username" : "Rahul R",
+  "password" : "$2a$10$KzKr98A244aRxi7fjjzDR.h/HmJ944tBBGRhE3ncacvidpe/P6NFO",
+  "accountNonExpired" : true,
+  "credentialsNonExpired" : true,
+  "accountNonLocked" : true,
+  "enabled" : true
+}, {
+  "username" : "Bhanu",
+  "password" : "$2a$10$8iazCxV1gLXXFtsaJuyT4eBxBldGdAJf4QJY3XE0nEHfVFGm0kvsW",
+  "accountNonExpired" : true,
+  "credentialsNonExpired" : true,
+  "accountNonLocked" : true,
+  "enabled" : true
+}, {
+  "username" : "Aryan",
+  "password" : "$2a$10$mfqUmu/Uhu2cxwjEdlSIE.xaFcjLVD9SJXyey.Q4VM.hcNj1EE26m",
+  "accountNonExpired" : true,
+  "credentialsNonExpired" : true,
+  "accountNonLocked" : true,
+  "enabled" : true
+}, {
+  "username" : "ABCDEF",
+  "password" : "$2a$10$suadNXs7kYbTO74cp6UjTOjk8Y/sv8d/efZpmr8PhM8Vuxs0bjMs6",
+  "accountNonExpired" : true,
+  "credentialsNonExpired" : true,
+  "accountNonLocked" : true,
+  "enabled" : true
+}, {
+  "username" : "mnbv",
+  "password" : "$2a$10$pH/bVlPU/PL0.CWqS3Ye2uZEaa6OVypdDkk4AWAPD8yJTCF/Mpmoa",
+  "accountNonExpired" : true,
+  "credentialsNonExpired" : true,
+  "accountNonLocked" : true,
+  "enabled" : true
+}, {
+  "username" : "Test@123",
+  "password" : "$2a$10$Ag1WczJQdaM3Jwkez0Vm9uqvjjzYXoQ60corkTe8zb5PBAyed6Q2q",
+  "accountNonExpired" : true,
+  "credentialsNonExpired" : true,
+  "accountNonLocked" : true,
+  "enabled" : true
+}, {
+  "username" : "Test@12",
+  "password" : "$2a$10$7wwL5xMGK00TBdxIdM/7EOQ4.auFyESboSzlAgOebOEt95SlAAIZi",
+  "accountNonExpired" : true,
+  "credentialsNonExpired" : true,
+  "accountNonLocked" : true,
+  "enabled" : true
+} ]
